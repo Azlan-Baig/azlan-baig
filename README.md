@@ -52,7 +52,7 @@ I’m a Full-Stack & Generative AI Developer with experience building scalable w
 
 * 💼 LinkedIn: [Azlan-Baig/](https://www.linkedin.com/in/azlan-baig/)
 * 📧 Email: [azlanbaigbaig@gmail.com](mailto:azlanbaigbaig@gmail.com)
-* 🌐 Website: [Azlan Baig](https://www.azlanbaig.com)
+* 🌐 Website: [azlanbaig.com](https://www.azlanbaig.com)
 
 ---
 
