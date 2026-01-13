@@ -1,6 +1,4 @@
-# Hi 👋 I'm Azlan Baig
-
-🚀 **Full‑Stack Web, App & AI Developer** | 🧠 DevOps‑oriented | ⚙️ Automation & Cloud Enthusiast
+Hi, I’m Azlan Baig — a Full-Stack & Generative AI Developer building scalable AI-driven solutions.
 
 I build **scalable web & mobile apps**, design **AI‑powered systems**, and automate infrastructure using modern **DevOps & cloud** practices. I enjoy turning ideas into reliable products with clean architecture and performance in mind.
 
@@ -10,11 +8,9 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 
 [![Upwork](https://img.shields.io/badge/Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0140610b0b387e04b2?viewMode=1)
 
-- 💼 I’m currently working as a **Full-time Freelancer**
 - 💻 Most used line of code: `git commit -m "Initial Commit"`
 - 🤝 Looking to collaborate on **Full-Stack, AI & Automation projects**
 - ⚡ Fun fact: I can code for **12+ hours continuously**
-
 
 ---
 
@@ -24,69 +20,30 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 * 💻 Hands‑on with **Web, Backend, Mobile, AI & Cloud**
 
 ---
+## ⚡ Technologies
 
-## 🛠️ Tech Stack
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
 
-### 🌐 Frontend
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
 
-* HTML5, CSS3, JavaScript (ES6+)
-* TypeScript
-* React.js, Next.js
-* Tailwind CSS, Bootstrap
+![PostgreSQL](https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
 
-### 🧩 Backend
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws)
 
-* Node.js, Express.js
-* Python, Django
-* ASP.NET Core / C#
-* REST APIs, MVC Architecture
-
-### 🗄️ Databases
-
-* PostgreSQL
-* MongoDB
-* SQL Server
-* Redis (basic)
-
-### 📱 Mobile & App
-
-* React Native (basics)
-* API‑driven mobile backends
-
-### 🤖 AI / ML
-
-* Python for AI
-* LLMs (LangChain basics)
-* Hugging Face Transformers
-* Prompt Engineering
-* Agent‑based AI workflows
-
-### ☁️ DevOps / Cloud
-
-* Docker
-* Kubernetes
-* Terraform
-* Ansible
-* CI/CD Pipelines (GitHub Actions)
-* Linux
-* AWS (EC2, S3, basics)
-
-### 🔐 DevSecOps (Learning & Practicing)
-
-* Secure CI/CD concepts
-* Secrets management
-* Infrastructure security basics
-
-### 🧰 Tools & Others
-
-* Git & GitHub
-* VS Code
-* Postman
-* pgAdmin
-* PowerShell
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
 
 ---
-
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AzlanBaig\&show_icons=true\&theme=tokyonight)
