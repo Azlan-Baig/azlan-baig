@@ -23,6 +23,7 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 ## ⚡ Technologies
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![React Native](https://camo.githubusercontent.com/2ca3df6cb852fbc2a7d9f215cb234da8a56a6f682a5e7125999a4c7871643d1b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f72656163745f6e61746976652d2532333230323332612e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d253233363144414642)
 ![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
 ![NESTJS](https://camo.githubusercontent.com/310afab7a680f2e7a0d7d2f8403830526c7c3fdfdb274c55ce1ec746d88dc172/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e6573746a732d2532334530323334452e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6573746a73266c6f676f436f6c6f723d7768697465)
@@ -45,45 +46,12 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
 !
 ---
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AzlanBaig\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AzlanBaig\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AzlanBaig\&theme=tokyonight)
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 Full‑Stack Web Applications
-
-* MERN / PERN based production‑ready apps
-* Authentication, role‑based access, dashboards
-
-### 🔹 DevOps Projects
-
-* Dockerized microservices
-* Kubernetes deployments
-* Terraform IaC setups
-* CI/CD pipelines with GitHub Actions
-
-### 🔹 AI‑Powered Systems
-
-* LLM‑based chatbots
-* AI automation agents
-* Prompt‑driven workflows
-
-*(Pinned repositories showcase my best work 👇)*
-
----
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: [https://www.linkedin.com/](https://www.linkedin.com/)
-* 📧 Email: [azlanbaig@example.com](mailto:azlanbaig@example.com)
-* 🌐 Portfolio: Coming Soon
+* 💼 LinkedIn: [https://www.linkedin.com/](https://www.linkedin.com/in/azlan-baig/)
+* 📧 Email: [azlanbaigbaig@gmail.com](mailto:azlanbaigbaig@gmail.com)
+* 🌐 Website: [Azlan Baig](https://www.azlanbaig.com)
 
 ---
 
