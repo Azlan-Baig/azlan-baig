@@ -25,6 +25,7 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
 ![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![NESTJS](https://camo.githubusercontent.com/310afab7a680f2e7a0d7d2f8403830526c7c3fdfdb274c55ce1ec746d88dc172/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e6573746a732d2532334530323334452e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6573746a73266c6f676f436f6c6f723d7768697465)
 ![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
@@ -42,7 +43,7 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-
+!
 ---
 ## 📊 GitHub Stats
 
