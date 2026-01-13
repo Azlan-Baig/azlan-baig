@@ -6,14 +6,22 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 
 ---
 
+## 📫 Reach me out!
+
+[![Upwork](https://img.shields.io/badge/Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0140610b0b387e04b2?viewMode=1)
+
+- 💼 I’m currently working as a **Full-time Freelancer**
+- 💻 Most used line of code: `git commit -m "Initial Commit"`
+- 🤝 Looking to collaborate on **Full-Stack, AI & Automation projects**
+- ⚡ Fun fact: I can code for **12+ hours continuously**
+
+
+---
+
 ## 🧑‍💻 About Me
 
 * 🎓 Software Engineer (Full‑Stack + DevOps background)
 * 💻 Hands‑on with **Web, Backend, Mobile, AI & Cloud**
-* ⚙️ Strong interest in **DevOps / DevSecOps / Automation**
-* 🧠 Exploring **Agentic AI, LLMs & intelligent systems**
-* 🏋️ Gym & ⚽ football enthusiast
-* 📍 Based in Pakistan | Open to global opportunities
 
 ---
 
