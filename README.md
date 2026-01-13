@@ -1,10 +1,10 @@
-Hi, I’m Azlan Baig — a Full-Stack & Generative AI Developer building scalable AI-driven solutions.
+# 👋 Hi, I’m **Azlan Baig** — 🚀 Full-Stack & 🤖 Generative AI Developer building scalable AI-driven solutions ⚡
 
-I build **scalable web & mobile apps**, design **AI‑powered systems**, and automate infrastructure using modern **DevOps & cloud** practices. I enjoy turning ideas into reliable products with clean architecture and performance in mind.
+I’m a Full-Stack & Generative AI Developer with experience building scalable web and mobile applications, integrating AI agents and automation, and deploying systems using modern cloud and DevOps workflows. I enjoy transforming ideas into robust, high-performance products backed by clean, maintainable architecture.
 
 ---
 
-## 📫 Reach me out!
+## 📫 Reach me out
 
 [![Upwork](https://img.shields.io/badge/Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0140610b0b387e04b2?viewMode=1)
 
@@ -33,6 +33,7 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
+![FastApi](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 
 ![PostgreSQL](https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
@@ -49,7 +50,7 @@ I build **scalable web & mobile apps**, design **AI‑powered systems**, and aut
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: [https://www.linkedin.com/](https://www.linkedin.com/in/azlan-baig/)
+* 💼 LinkedIn: [Azlan-Baig/](https://www.linkedin.com/in/azlan-baig/)
 * 📧 Email: [azlanbaigbaig@gmail.com](mailto:azlanbaigbaig@gmail.com)
 * 🌐 Website: [Azlan Baig](https://www.azlanbaig.com)
 
